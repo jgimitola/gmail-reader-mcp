@@ -1,0 +1,16 @@
+# Dependencies
+node_modules
+
+# Build artifacts
+dist
+*.tsbuildinfo
+
+# Environment & secrets
+.env*
+client_secret*.json
+credentials*.json
+token*.json
+
+# Misc
+.claude
+.playwright-mcp

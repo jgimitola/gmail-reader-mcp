@@ -1,0 +1,58 @@
+{
+  "name": "gmail-reader-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for reading Gmail via the Gmail API: list, search, and fetch emails (batched), and download attachments.",
+  "main": "dist/mcp-server.js",
+  "types": "dist/mcp-server.d.ts",
+  "sideEffects": false,
+  "bin": {
+    "gmail-reader-mcp": "dist/mcp-server.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "mcp": "tsx src/mcp-server.ts",
+    "build": "tsc",
+    "prepublishOnly": "npm run format:check && npm run build",
+    "postversion": "git push --follow-tags",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gmail",
+    "google",
+    "email"
+  ],
+  "author": "Jesús Imitola",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jgimitola/gmail-reader-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jgimitola/gmail-reader-mcp/issues"
+  },
+  "homepage": "https://github.com/jgimitola/gmail-reader-mcp#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@googleapis/gmail": "^22.1.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@napi-rs/keyring": "^2.1.2",
+    "dotenv": "^18.0.10",
+    "google-auth-library": "^11.3.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  }
+}

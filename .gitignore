@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+*.tsbuildinfo
+
+# Environment & secrets — OAuth client secret and any token files
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+token*.json
+
+# Logs
+npm-debug.log*
+
+# Misc
+.DS_Store
+.claude/
+.playwright-mcp/
